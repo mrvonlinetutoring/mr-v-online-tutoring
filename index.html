@@ -1,97 +1,96 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mr. V Online Tutoring — O-Level and A-Level tutoring, free ZIMSEC project guidance, chess activities and stationery in Bulawayo.">
-  <meta name="theme-color" content="#082d68">
-  <title>Mr. V Online Tutoring | Learn Anywhere. Anytime.</title>
-  <style>
-    :root{--navy:#082d68;--blue:#0b4aa0;--gold:#f4c64e;--ink:#17243a;--muted:#64748b;--paper:#f5f8fc;--white:#fff}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
-    a{color:inherit}.wrap{width:min(1120px,92%);margin:auto}.topbar{background:#061f4a;color:#eaf1ff;font-size:.9rem;padding:8px 0}.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-    header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 5px 18px #00183b33}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:15px 0}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;letter-spacing:.2px}.brand-mark{height:44px;width:44px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:1.45rem;font-weight:900}.brand small{display:block;font-size:.72rem;color:#d5e4ff;font-weight:500;letter-spacing:1px}.navlinks{display:flex;gap:20px;align-items:center}.navlinks a{text-decoration:none;font-size:.92rem;color:#eaf1ff}.navlinks a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid #ffffff66;color:white;border-radius:8px;padding:8px 11px;font-size:1.1rem}
-    .hero{background:radial-gradient(circle at 75% 20%,#1b5cb1 0,#0a397c 38%,#061f4a 100%);color:white;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:45px;align-items:center;padding:78px 0}.eyebrow{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:.8rem}.hero h1{font-size:clamp(2.5rem,5vw,4.5rem);line-height:1.04;margin:14px 0 18px;max-width:720px}.hero h1 span{color:var(--gold)}.hero p{font-size:1.12rem;color:#dce9ff;max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;text-decoration:none;border-radius:999px;padding:13px 21px;font-weight:800;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--gold);color:#152b4c}.outline{border:1px solid #c8d9f6;color:white}.hero-card{background:#ffffff12;border:1px solid #ffffff35;border-radius:24px;padding:24px;box-shadow:0 25px 70px #00153655;backdrop-filter:blur(6px)}.hero-card .big-v{font-size:7rem;line-height:1;text-align:center;font-weight:900;color:var(--gold);text-shadow:0 8px 0 #061d47}.hero-card h3{text-align:center;margin:8px 0 2px}.hero-card p{text-align:center;font-size:.95rem;margin:0 auto;color:#dce9ff}.quickfacts{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}.quickfacts span{font-size:.8rem;border:1px solid #ffffff40;padding:6px 10px;border-radius:30px}
-    section{padding:72px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 36px}.section-head .eyebrow{color:var(--blue)}h2{font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.15;margin:8px 0 12px;color:var(--navy)}.section-head p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #e3eaf4;border-radius:17px;padding:23px;box-shadow:0 8px 25px #12345a0a}.card .icon{width:44px;height:44px;border-radius:13px;background:#fff4cf;color:#785400;display:grid;place-items:center;font-size:1.35rem;margin-bottom:14px}.card h3{margin:0 0 7px;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:.95rem}.level{display:inline-block;margin-top:13px;background:#edf4ff;color:#164b91;padding:4px 9px;border-radius:30px;font-size:.75rem;font-weight:800}
-    .band{background:#eaf1fb}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.feature-list{padding:0;list-style:none}.feature-list li{margin:12px 0;padding-left:29px;position:relative}.feature-list li:before{content:"✓";position:absolute;left:0;color:#0d7a50;font-weight:900}.media-card{background:#fff;border-radius:20px;padding:12px;box-shadow:0 15px 35px #15345a18}.media-card img{width:100%;display:block;border-radius:13px}.media-card p{font-size:.85rem;color:var(--muted);padding:0 8px 4px}
-    .video-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.video{background:white;border-radius:18px;padding:20px;border:1px solid #e3eaf4}.video .thumb{aspect-ratio:16/9;background:linear-gradient(135deg,#082d68,#1b5cb1);border-radius:12px;color:#ffdb70;display:grid;place-items:center;font-size:3rem;margin-bottom:14px}.video h3{margin:0 0 6px;color:var(--navy)}.video p{color:var(--muted);font-size:.92rem}
-    .shop-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}.price-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.price-item{background:#fff;border:1px solid #e2e9f3;border-radius:12px;padding:13px 15px;display:flex;justify-content:space-between;gap:10px}.price-item strong{color:var(--navy)}.price-item span{font-weight:800;white-space:nowrap}.deal{background:linear-gradient(135deg,#082d68,#0c4b9e);color:white;border-radius:20px;padding:25px}.deal h3{color:var(--gold);font-size:1.4rem;margin:0}.deal .price{font-size:2.2rem;font-weight:900;color:var(--gold);margin:4px 0 12px}.deal ul{padding-left:20px}.note{font-size:.82rem;color:#d9e7ff}
-    .contact{background:var(--navy);color:white}.contact h2{color:white}.contact .section-head p{color:#d5e3f9}.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.contact-tile{background:#ffffff12;border:1px solid #ffffff2b;padding:20px;border-radius:15px}.contact-tile strong{display:block;color:var(--gold);margin-bottom:5px}.contact-tile a{color:white;text-decoration:none;overflow-wrap:anywhere}.contact-tile a:hover{text-decoration:underline}
-    footer{background:#061a3c;color:#b9c9e3;text-align:center;padding:22px;font-size:.86rem}.float-wa{position:fixed;right:18px;bottom:18px;background:#159b58;color:white;text-decoration:none;padding:13px 18px;border-radius:50px;font-weight:900;box-shadow:0 8px 25px #001c3b55;z-index:20}
-    @media(max-width:800px){.hero-grid,.two-col,.shop-grid{grid-template-columns:1fr}.hero-grid{padding:55px 0}.hero-card{max-width:420px;margin:auto}.cards{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:#082d68;padding:18px 4%;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.contact-grid{grid-template-columns:1fr}.video-grid{grid-template-columns:1fr}}
-    @media(max-width:520px){section{padding:54px 0}.cards{grid-template-columns:1fr}.price-list{grid-template-columns:1fr}.topbar .wrap{justify-content:center;text-align:center}.hero h1{font-size:2.7rem}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MR. V Online Tutoring - Learn Today. Excel Tomorrow.</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f5f1e8;color:#0a2342}
+header{background:#0a2342;color:white;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-box{background:linear-gradient(#e8c87a,#a67c2e);color:#0a2342;font-size:28px;font-weight:900;width:48px;height:48px;display:flex;align-items:center;justify-content:center;border-radius:10px;border:2px solid #e8c87a}
+.logo b{font-size:22px;letter-spacing:1px}
+.logo span{display:block;font-size:9px;letter-spacing:3px;color:#e8c87a;font-weight:400}
+nav{display:flex;gap:22px;align-items:center}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a.active{color:#e8c87a;border-bottom:2px solid #e8c87a;padding-bottom:3px}
+.btn-gold{background:linear-gradient(#e8c87a,#c9a86a);color:#0a2342!important;padding:10px 18px;border-radius:20px;font-weight:700;text-decoration:none;font-size:14px}
+.hero{background:white;margin:0 auto;max-width:1200px;display:flex;gap:40px;padding:40px 40px 30px;align-items:center}
+.hero-left{flex:1;position:relative;text-align:center}
+.hero-left img{width:100%;max-width:420px;height:520px;object-fit:cover;border-radius:20px}
+.hero-left .badge{position:absolute;bottom:58px;left:18px;background:white;padding:10px 14px;border-radius:12px;display:flex;gap:10px;align-items:center;text-align:left;box-shadow:0 4px 20px rgba(0,0,0,.15);font-size:12px}
+.hero-left .name{background:#0a2342;color:white;display:inline-block;padding:8px 18px;border-radius:20px;font-size:12px;margin-top:12px}
+.hero-right{flex:1.1}
+.eyebrow{color:#c9a86a;letter-spacing:3px;font-size:11px;font-weight:700}
+.hero-right h1{font-size:56px;line-height:1.05;margin:14px 0}
+.hero-right h1 span{color:#c9a86a}
+.hero-right h3{font-size:19px;font-weight:600;margin-bottom:12px}
+.hero-right p{color:#555;line-height:1.6;font-size:15px}
+.hero-btns{margin:22px 0;display:flex;gap:12px}
+.btn-outline{border:1px solid #0a2342;padding:12px 18px;border-radius:20px;text-decoration:none;color:#0a2342;font-weight:700;font-size:14px}
+.cards{display:flex;gap:12px;margin-top:10px}
+.card{background:#f9f9f9;border:1px solid #eee;padding:14px;border-radius:12px;display:flex;gap:10px;flex:1;align-items:center}
+.card b{font-size:14px}
+.card small{color:#777;font-size:11px}
+.card .icon{font-size:26px;background:#0a2342;width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center}
+.bottombar{background:#0a2342;color:white;max-width:1200px;margin:0 auto;padding:14px;display:flex;justify-content:space-around;font-size:13px;border-radius:0 0 15px 15px}
+section{max-width:1200px;margin:40px auto;padding:0 40px}
+section h2{font-size:32px;margin-bottom:10px}
+section h2 span{color:#c9a86a}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:20px}
+.box{background:white;padding:22px;border-radius:14px;border:1px solid #eee}
+.box h3{margin-bottom:8px}
+.box p{color:#555;font-size:14px;line-height:1.6}
+.price{font-size:32px;font-weight:900;margin:10px 0}
+.price small{font-size:14px;color:#777;font-weight:400}
+ul{margin-left:18px;color:#555;font-size:14px;line-height:1.8}
+footer{background:#0a2342;color:white;text-align:center;padding:25px;font-size:13px}
+@media(max-width:800px){.hero{flex-direction:column;padding:20px}nav{display:none}.hero-right h1{font-size:38px}.grid{grid-template-columns:1fr}.hero-left img{height:auto}}
+</style>
 </head>
 <body>
-  <div class="topbar"><div class="wrap"><span>Bulawayo, Zimbabwe · Learn Anywhere · Anytime</span><span>Call / WhatsApp: <strong>+263 78 093 3578</strong></span></div></div>
-  <header><div class="wrap nav">
-    <a class="brand" href="#home"><span class="brand-mark">V</span><span>MR. V ONLINE TUTORING<small>LEARN · PRACTISE · EXCEL</small></span></a>
-    <button class="menu" aria-label="Open navigation" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button>
-    <nav class="navlinks"><a href="#subjects">Subjects</a><a href="#learning">Learning</a><a href="#activities">Activities</a><a href="#stationery">Stationery</a><a href="#contact">Contact</a></nav>
-  </div></header>
-  <main>
-    <section class="hero" id="home"><div class="wrap hero-grid">
-      <img src="mrv.jpg" style="width:280px; border-radius:20px; display:block; margin:0 auto 20px auto;"><div><div class="eyebrow">Your learning journey starts here</div><h1>Learn Today.<br><span>Excel Tomorrow.</span></h1>
-        <p>Supportive tutoring, useful learning resources and opportunities to grow beyond the classroom. Study with Mr. V — online, in your own learning journey.</p>
-        <div class="actions"><a class="btn primary" href="https://wa.me/263780933578?text=Hello%20Mr.%20V%2C%20I%20would%20like%20to%20enquire%20about%20tutoring." target="_blank" rel="noopener">Enquire about lessons</a><a class="btn outline" href="#subjects">Explore subjects</a></div>
-        <div class="quickfacts"><span>O-Level</span><span>A-Level</span><span>ZIMSEC projects</span><span>Chess</span></div>
-      </div>
-      <div class="hero-card"><div class="big-v">V</div><h3>Mr. V Online Tutoring</h3><p>Building confidence, one lesson at a time.</p></div>
-    </div></section>
 
-    <section id="subjects"><div class="wrap"><div class="section-head"><div class="eyebrow">What you can study</div><h2>Subjects & Tutoring</h2><p>O-Level and A-Level learning support across the subjects listed below. Contact Mr. V to enquire about lesson arrangements.</p></div>
-      <div class="cards">
-        <article class="card"><div class="icon">∑</div><h3>O-Level Mathematics</h3><p>Build mathematical understanding, practise problem-solving and strengthen exam preparation.</p><span class="level">O-Level</span></article>
-        <article class="card"><div class="icon">⚛</div><h3>Pure Physics</h3><p>Explore concepts, understand principles and develop confidence in solving physics problems.</p><span class="level">O-Level</span></article>
-        <article class="card"><div class="icon">⚗</div><h3>Pure Chemistry</h3><p>Work through chemical concepts, equations and structured questions.</p><span class="level">O-Level</span></article>
-        <article class="card"><div class="icon">🧬</div><h3>Biology</h3><p>Study living systems, key processes and the ideas behind biological topics.</p><span class="level">O-Level</span></article>
-        <article class="card"><div class="icon">🔬</div><h3>Combined Science</h3><p>Strengthen science knowledge and practise applying it to questions.</p><span class="level">O-Level</span></article>
-        <article class="card"><div class="icon">✍</div><h3>English</h3><p>Develop language skills, comprehension and written communication.</p><span class="level">O-Level</span></article>
-        <article class="card"><div class="icon">∫</div><h3>A-Level Mathematics</h3><p>Deepen mathematical reasoning and work through advanced mathematical problems.</p><span class="level">A-Level</span></article>
-      </div>
-    </div></section>
+<header>
+<div class="logo"><div class="logo-box">V</div><div><b>MR. V</b><span>ONLINE TUTORING</span></div></div>
+<nav><a href="#home" class="active">Home</a><a href="#about">About</a><a href="#subjects">Subjects</a><a href="#how">How It Works</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a><a href="#contact" class="btn-gold">Book a Lesson →</a></nav>
+</header>
 
-    <section class="band" id="learning"><div class="wrap two-col">
-      <div><div class="eyebrow">Learn beyond the lesson</div><h2>Free learning resources</h2><p>Learning does not have to stop when a lesson ends. Explore Mr. V's online resources and join the WhatsApp channel for additional free lessons.</p>
-        <ul class="feature-list"><li>Free ZIMSEC project guidance on YouTube</li><li>Extra free lessons shared through the WhatsApp channel</li><li>Study support that students can revisit in their own time</li></ul>
-        <div class="actions"><a class="btn primary" style="background:#082d68;color:white" href="https://www.youtube.com/@MrVOnlineTutoring" target="_blank" rel="noopener">Visit YouTube channel</a><a class="btn" style="background:#159b58;color:white" href="https://www.whatsapp.com/channel/0029Vb7QOY12v1J1WjDsqY0d" target="_blank" rel="noopener">Join WhatsApp channel</a></div>
-      </div>
-      <div class="media-card"><img src="assets/back-to-school-poster.webp" alt="Mr. V Online Tutoring 2027 back to school stationery sale poster"><p>Mr. V Online Tutoring — 2027 Back to School Sale.</p></div>
-    </div></section>
+<div class="hero" id="home">
+<div class="hero-left">
+<img src="mrv.jpg" alt="Mr. V">
+<div class="badge">⭐ <div><b>Trusted by Parents & Students</b><br>One-on-one online lessons</div></div>
+<div class="name">MR. V &nbsp;—&nbsp; Founder & Lead Tutor</div>
+</div>
+<div class="hero-right">
+<div class="eyebrow">— WELCOME TO MR. V ONLINE TUTORING</div>
+<h1>Learn Today.<br><span>Excel Tomorrow.</span></h1>
+<h3>Online Tutoring for Primary, Secondary and O-Level</h3>
+<p>Personalised one-on-one online tutoring that builds strong foundations, boosts confidence, and helps students excel — from anywhere.</p>
+<div class="hero-btns"><a href="#contact" class="btn-gold">Book a Lesson →</a><a href="#subjects" class="btn-outline">Explore Subjects ↓</a></div>
+<div class="cards">
+<div class="card"><div class="icon">π</div><div><b>Maths</b><br><small>Primary to O-Level</small></div></div>
+<div class="card"><div class="icon">📖</div><div><b>English</b><br><small>Reading, Writing & Grammar</small></div></div>
+<div class="card"><div class="icon">⚛️</div><div><b>Science</b><br><small>Concept Clarity Made Simple</small></div></div>
+</div>
+</div>
+</div>
+<div class="bottombar"><span>🎥 Live Online Sessions</span><span>📅 Flexible Scheduling</span><span>📈 Progress You Can See</span></div>
 
-    <section id="activities"><div class="wrap"><div class="section-head"><div class="eyebrow">More than academics</div><h2>Projects, chess & enrichment</h2><p>Explore practical learning resources and extracurricular activities that encourage curiosity, strategy and independent thinking.</p></div>
-      <div class="video-grid">
-        <article class="video"><div class="thumb">▶</div><h3>ZIMSEC project guidance</h3><p>Watch an example of the ZIMSEC project content shared on the Mr. V Online Tutoring YouTube channel.</p><a class="btn primary" style="background:#082d68;color:white" href="https://www.youtube.com/watch?v=JWVL6fr_a3s&t=34s" target="_blank" rel="noopener">Watch project video</a></article>
-        <article class="video"><div class="thumb">♟</div><h3>Chess & strategic thinking</h3><p>Chess is one of the extracurricular activities featured by Mr. V. Watch a chess game and enjoy the challenge.</p><a class="btn primary" style="background:#082d68;color:white" href="https://www.youtube.com/watch?v=1lc08Gnkqmk" target="_blank" rel="noopener">Watch chess game</a></article>
-      </div>
-    </div></section>
+<section id="about"><h2>About <span>Mr. V</span></h2><p style="color:#555;line-height:1.7">Hi, I'm Mr. V — Founder and Lead Tutor. I help Primary, Secondary and O-Level students build confidence in Maths, English and Science through patient, personalised one-on-one lessons. My goal is simple: make learning clear, enjoyable, and results-driven.</p></section>
 
-    <section class="band" id="stationery"><div class="wrap"><div class="section-head"><div class="eyebrow">School essentials</div><h2>Stationery & Back-to-School Sale</h2><p>Browse the products and prices shown in the 2027 Back to School Sale poster. Please contact us to confirm availability before ordering.</p></div>
-      <div class="shop-grid"><div class="price-list">
-        <div class="price-item"><strong>Calculator</strong><span>$5</span></div>
-        <div class="price-item"><strong>Maths Set</strong><span>$2</span></div>
-        <div class="price-item"><strong>Graph Book</strong><span>$1</span></div>
-        <div class="price-item"><strong>Bond Paper (25 sheets)</strong><span>10 Rands</span></div>
-        <div class="price-item"><strong>Ruler (30 cm)</strong><span>$0.50</span></div>
-        <div class="price-item"><strong>Pens (pack of 3)</strong><span>$1</span></div>
-        <div class="price-item"><strong>Exercise Book (72 page)</strong><span>$0.50</span></div>
-        <div class="price-item"><strong>Exercise Book (32 page)</strong><span>$0.35</span></div>
-        <div class="price-item"><strong>Counter Book (1 quire)</strong><span>$1</span></div>
-        <div class="price-item"><strong>Counter Book (2 quire)</strong><span>$1.50</span></div>
-      </div>
-      <aside class="deal"><div class="eyebrow">Special offer</div><h3>Back-to-School Pack</h3><div class="price">$10 only</div><p>Includes:</p><ul><li>5 exercise books</li><li>1 maths set</li><li>1 ruler</li><li>3 pens</li><li>1 graph book</li></ul><p class="note">Prices and availability should be confirmed with Mr. V before purchase.</p><a class="btn primary" href="https://wa.me/263780933578?text=Hello%20Mr.%20V%2C%20I%20would%20like%20to%20order%20the%20Back-to-School%20Pack." target="_blank" rel="noopener">Order via WhatsApp</a></aside></div>
-    </div></section>
+<section id="subjects"><h2>What We <span>Teach</span></h2><div class="grid"><div class="box"><h3>π Maths</h3><p>From foundations to O-Level — numbers, algebra, geometry and exam technique made simple.</p></div><div class="box"><h3>📖 English</h3><p>Reading, writing, comprehension and grammar. Build strong communication and exam confidence.</p></div><div class="box"><h3>⚛️ Science</h3><p>Biology, Chemistry and Physics concepts explained clearly with real examples.</p></div></div></section>
 
-    <section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Get in touch</div><h2>Let's help you move forward</h2><p>For tutoring enquiries, learning resources or stationery orders, contact Mr. V.</p></div>
-      <div class="contact-grid">
-        <div class="contact-tile"><strong>Call / WhatsApp</strong><a href="https://wa.me/263780933578" target="_blank" rel="noopener">+263 78 093 3578</a></div>
-        <div class="contact-tile"><strong>YouTube</strong><a href="https://www.youtube.com/@MrVOnlineTutoring" target="_blank" rel="noopener">@MrVOnlineTutoring</a></div>
-        <div class="contact-tile"><strong>WhatsApp Channel</strong><a href="https://www.whatsapp.com/channel/0029Vb7QOY12v1J1WjDsqY0d" target="_blank" rel="noopener">Join for free extra lessons</a></div>
-      </div>
-    </div></section>
-  </main>
-  <footer>© <span id="year"></span> Mr. V Online Tutoring · Bulawayo, Zimbabwe · Learn Anywhere. Anytime.</footer>
-  <a class="float-wa" href="https://wa.me/263780933578" target="_blank" rel="noopener">WhatsApp Mr. V</a>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.navlinks').classList.remove('open')));</script>
+<section id="how"><h2>How It <span>Works</span></h2><div class="grid"><div class="box"><h3>1. Book a Free Chat</h3><p>Tell us your child's level, subjects and goals on WhatsApp.</p></div><div class="box"><h3>2. Get a Personal Plan</h3><p>We create a learning plan just for your child.</p></div><div class="box"><h3>3. Learn & Excel</h3><p>Live one-on-one lessons, homework help and progress updates.</p></div></div></section>
+
+<section id="pricing"><h2>Simple <span>Pricing</span></h2><div class="grid">
+<div class="box"><h3>Single Lesson</h3><div class="price">$15 <small>/ lesson</small></div><ul><li>1 x 60 min lesson</li><li>One-on-one live</li><li>Homework help</li></ul><br><a href="#contact" class="btn-gold">Book Now</a></div>
+<div class="box" style="border:2px solid #c9a86a"><h3>⭐ Most Popular - Monthly</h3><div class="price">$50 <small>/ month</small></div><ul><li>4 x 60 min lessons</li><li>Personalised plan</li><li>Progress report</li><li>WhatsApp support</li></ul><br><a href="#contact" class="btn-gold">Book Now</a></div>
+<div class="box"><h3>Exam Boost</h3><div class="price">$90 <small>/ month</small></div><ul><li>8 x 60 min lessons</li><li>Past paper practice</li><li>Exam strategy</li></ul><br><a href="#contact" class="btn-gold">Book Now</a></div>
+</div><p style="font-size:12px;color:#777;margin-top:10px">You can change these prices anytime — just tell me your real prices and I will update them.</p></section>
+
+<section id="contact"><h2>Book a <span>Lesson</span></h2><div class="box"><p style="font-size:16px">Ready to start? Message Mr. V on WhatsApp or email:</p><br><p><b>WhatsApp:</b> +263 77 123 4567 (replace with your number)</p><p><b>Email:</b> mrvonlinetutoring@gmail.com</p><br><a href="https://wa.me/263771234567" class="btn-gold">Message on WhatsApp →</a></div></section>
+
+<footer>© 2026 MR. V Online Tutoring | Learn Today. Excel Tomorrow.</footer>
 </body>
 </html>
