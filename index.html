@@ -30,7 +30,8 @@ nav a.active{color:#e8c87a;border-bottom:2px solid #e8c87a;padding-bottom:3px}
 .hero-btns{margin:22px 0;display:flex;gap:12px}
 .btn-outline{border:1px solid #0a2342;padding:12px 18px;border-radius:20px;text-decoration:none;color:#0a2342;font-weight:700;font-size:14px}
 .cards{display:flex;gap:12px;margin-top:10px}
-.card{background:#f9f9f9;border:1px solid #eee;padding:14px;border-radius:12px;display:flex;gap:10px;flex:1;align-items:center}
+.card{background:#f9f9f9;border:1px solid #eee;padding:14px;border-radius:12px;display:flex;gap:10px;flex:1;align-items:center;text-decoration:none;color:#0a2342;transition:0.2s;cursor:pointer}
+.card:hover{transform:translateY(-3px);box-shadow:0 6px 18px rgba(0,0,0,.12);border-color:#c9a86a}
 .card b{font-size:14px}
 .card small{color:#777;font-size:11px}
 .card .icon{font-size:26px;background:#0a2342;width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center}
@@ -39,7 +40,8 @@ section{max-width:1200px;margin:40px auto;padding:0 40px}
 section h2{font-size:32px;margin-bottom:10px}
 section h2 span{color:#c9a86a}
 .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:20px}
-.box{background:white;padding:22px;border-radius:14px;border:1px solid #eee}
+.box{background:white;padding:22px;border-radius:14px;border:1px solid #eee;text-decoration:none;color:#0a2342;display:block;transition:0.2s;cursor:pointer}
+.box:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.12);border-color:#c9a86a}
 .box h3{margin-bottom:8px}
 .box p{color:#555;font-size:14px;line-height:1.6}
 .price{font-size:32px;font-weight:900;margin:10px 0}
@@ -69,9 +71,9 @@ footer{background:#0a2342;color:white;text-align:center;padding:25px;font-size:1
 <p>Personalised one-on-one online tutoring that builds strong foundations, boosts confidence, and helps students excel — from anywhere.</p>
 <div class="hero-btns"><a href="#contact" class="btn-gold">Book a Lesson →</a><a href="#subjects" class="btn-outline">Explore Subjects ↓</a></div>
 <div class="cards">
-<div class="card"><div class="icon">π</div><div><b>Maths</b><br><small>Primary to O-Level</small></div></div>
-<div class="card"><div class="icon">📖</div><div><b>English</b><br><small>Reading, Writing & Grammar</small></div></div>
-<div class="card"><div class="icon">⚛️</div><div><b>Science</b><br><small>Concept Clarity Made Simple</small></div></div>
+<a href="https://www.youtube.com/@MrVOnlineTutoring/search?query=Maths" target="_blank" class="card"><div class="icon">π</div><div><b>Maths</b><br><small>Primary to O-Level • Watch Free →</small></div></a>
+<a href="https://www.youtube.com/@MrVOnlineTutoring/search?query=English" target="_blank" class="card"><div class="icon">📖</div><div><b>English</b><br><small>Reading, Writing & Grammar • Watch Free →</small></div></a>
+<a href="https://www.youtube.com/@MrVOnlineTutoring/search?query=Combined%20Science" target="_blank" class="card"><div class="icon">⚛️</div><div><b>Science</b><br><small>Concept Clarity Made Simple • Watch Free →</small></div></a>
 </div>
 </div>
 </div>
@@ -79,7 +81,11 @@ footer{background:#0a2342;color:white;text-align:center;padding:25px;font-size:1
 
 <section id="about"><h2>About <span>Mr. V</span></h2><p style="color:#555;line-height:1.7"><p>Hi, I'm Mr. V - Founder and Lead Tutor. I focus on tutoring ZJC, O Level and A Level. Subjects offered are Mathematics, Combined Science, Pure Physics, Pure Chemistry, Biology, English and A Level Mathematics. My goal is simple: make learning clear, enjoyable and results-driven.</p></p></section>
 
-<section id="subjects"><h2>What We <span>Teach</span></h2><div class="grid"><div class="box"><h3>π Maths</h3><p>From foundations to O-Level — numbers, algebra, geometry and exam technique made simple.</p></div><div class="box"><h3>📖 English</h3><p>Reading, writing, comprehension and grammar. Build strong communication and exam confidence.</p></div><div class="box"><h3>⚛️ Science</h3><p>Biology, Chemistry and Physics concepts explained clearly with real examples.</p></div></div></section>
+<section id="subjects"><h2>What We <span>Teach</span></h2><p style="color:#777;font-size:14px">Click a subject to watch FREE lessons on YouTube →</p><div class="grid">
+<a href="https://www.youtube.com/@MrVOnlineTutoring/search?query=Maths" target="_blank" class="box"><h3>π Maths</h3><p>From foundations to O-Level — numbers, algebra, geometry and exam technique made simple.</p><p style="color:#c9a86a;font-weight:700;margin-top:10px">▶ Watch Maths Videos →</p></a>
+<a href="https://www.youtube.com/@MrVOnlineTutoring/search?query=English" target="_blank" class="box"><h3>📖 English</h3><p>Reading, writing, comprehension and grammar. Build strong communication and exam confidence.</p><p style="color:#c9a86a;font-weight:700;margin-top:10px">▶ Watch English Videos →</p></a>
+<a href="https://www.youtube.com/@MrVOnlineTutoring/search?query=Combined%20Science" target="_blank" class="box"><h3>⚛️ Science</h3><p>Biology, Chemistry and Physics concepts explained clearly with real examples.</p><p style="color:#c9a86a;font-weight:700;margin-top:10px">▶ Watch Science Videos →</p></a>
+</div></section>
 
 <section id="how"><h2>How It <span>Works</span></h2><div class="grid"><div class="box"><h3>1. Book a Free Chat</h3><p>Tell us your child's level, subjects and goals on WhatsApp.</p></div><div class="box"><h3>2. Get a Personal Plan</h3><p>We create a learning plan just for your child.</p></div><div class="box"><h3>3. Learn & Excel</h3><p>Live one-on-one lessons, homework help and progress updates.</p></div></div></section>
 
